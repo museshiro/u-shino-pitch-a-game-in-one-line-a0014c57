@@ -1,0 +1,1 @@
+{"description":"Pitch a Game in One Line — one 124-character game pitch written to /output/entry.txt","license":"MIT","name":"u-shino-pitch-a-game-in-one-line-a0014c57","scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
